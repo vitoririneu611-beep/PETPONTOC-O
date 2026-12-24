@@ -1,0 +1,6 @@
+{
+  "name": "PET PONTO CÃO",
+  "description": "Pet shop, banho e tosa em Cafelândia, PR. Agende banho e banho e tosa pelo WhatsApp e ofereça carinho, cuidado e bem-estar para o seu melhor amigo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
